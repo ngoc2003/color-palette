@@ -3,8 +3,11 @@ import { Welcome } from "../welcome/welcome";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Color Palette Studio" },
+    {
+      name: "description",
+      content: "Interactively craft palettes, preview components, and export tokens.",
+    },
   ];
 }
 
